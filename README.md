@@ -16,6 +16,13 @@ Here are two synthetic exports joined by `order_id`. Checking the totals alone w
 
 The new 3.00 offsets the missing 2.00 and the 1.00 decrease. The comparison shows which records to inspect. To decide which export is correct, check the source orders.
 
+## Is this receipt for this order?
+
+A screenshot says Solana but the transaction ID starts with `0x`. The ID cannot be a Solana signature. Even a valid-looking ID could belong to an older order.
+
+- [Check an ID in your browser](https://novalabs.ijin.top/tools/merchant/txid) against a network and up to 500 previously used IDs. Inputs stay in the tab. A format check cannot confirm payment.
+- [Compare payment records](https://novalabs.ijin.top/tools/merchant/payment) with a free four-order example. Two errors cancel out in the total. The page also shows how to request a $20 review of three masked cases. Confirm the scope before sharing data.
+
 ## Two checks you can rerun
 
 - [CSV field swaps](https://github.com/shahnazsantamariaeboc-del/knolo-csv-handoff) · Run `python examples/verify_delivery.py examples/swapped.csv` in the project. The four records still add up to 1.740. The check flags the arrival notes on R1 and R2 and exits with status 1.
