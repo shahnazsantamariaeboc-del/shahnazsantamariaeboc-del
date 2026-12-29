@@ -23,6 +23,17 @@ A screenshot says Solana but the transaction ID starts with `0x`. The ID cannot 
 - [Check an ID in your browser](https://novalabs.ijin.top/tools/merchant/txid) against a network and up to 500 previously used IDs. Inputs stay in the tab. A format check cannot confirm payment.
 - [Compare payment records](https://novalabs.ijin.top/tools/merchant/payment) with a free four-order example. Two errors cancel out in the total. The page also shows how to request a $20 review of three masked cases. Confirm the scope before sharing data.
 
+## Try an order check without a wallet
+
+A payment export contains the same refund twice. After counting it once, order A2 is still $0.50 short. Run this [small Python example](https://github.com/shahnazsantamariaeboc-del/shahnazsantamariaeboc-del/blob/main/examples/merchant_examples.py) with Python 3.10 or newer. No packages are required.
+
+```sh
+python -I -S -B merchant_examples.py
+python -I -S -B merchant_examples.py --live csv-reconcile
+```
+
+The first command works offline. The second checks our [official MCP Registry listing](https://registry.modelcontextprotocol.io/v0.1/servers/top.ijin.novalabs%2Fmerchant-examples/versions/latest) and runs a fixed sample over HTTPS. Neither command can sign a payment. For the other 14 examples, use `--list` or [connect your MCP client](https://novalabs.ijin.top/tools/merchant#mcp-examples).
+
 ## Two checks you can rerun
 
 - [CSV field swaps](https://github.com/shahnazsantamariaeboc-del/knolo-csv-handoff) · Run `python examples/verify_delivery.py examples/swapped.csv` in the project. The four records still add up to 1.740. The check flags the arrival notes on R1 and R2 and exits with status 1.
